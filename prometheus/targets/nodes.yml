@@ -1,0 +1,6 @@
+# Other servers running node-exporter (port 9100, open only to the monitoring server).
+# Prometheus re-reads this file automatically — no restart needed.
+- targets: []
+  # - targets: ["10.0.0.11:9100"]
+  #   labels:
+  #     instance: web-1

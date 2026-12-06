@@ -1,0 +1,5 @@
+# Websites to check for uptime and SSL certificate expiry.
+# Prometheus re-reads this file automatically — no restart needed.
+- targets:
+    - https://example.com
+    - https://grafana.com
